@@ -1,0 +1,46 @@
+body {
+    background-color: #f3f0ff;
+    color: #30245c;
+}
+
+h2, h4 {
+    color: #6842c2;
+}
+
+.card {
+    background-color: #ffffff;
+}
+
+label {
+    color: #493b70;
+}
+
+.form-control,
+.form-select {
+    border-color: #d8cdf5;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #8965dc;
+    box-shadow: 0 0 0 3px rgba(137, 101, 220, 0.15);
+}
+
+.btn-primary {
+    background-color: #7651c9;
+    border-color: #7651c9;
+}
+
+.btn-primary:hover {
+    background-color: #5936a7;
+    border-color: #5936a7;
+}
+
+.table thead th {
+    background-color: #5936a7;
+    color: white;
+}
+
+.table tbody tr:hover {
+    background-color: #eee8ff;
+}
