@@ -76,8 +76,11 @@ function createtable(arr){
         </tr>   
         
         
+        
         `
+        
     })
+
     employee.innerHTML=result;
 }
 createtable(employeeArr);
@@ -100,6 +103,13 @@ function onemployeeAdd(eve){
     employeeArr.push(empObj)
     createtable(employeeArr)
     empform.reset();
+    swal.fire({
+            title:`New employee Added`,
+            icon:"success",
+            timer:3000,
+            showConfirmButton:false
+
+        })
 
 }
 // Edit
@@ -149,6 +159,13 @@ function onempUpdate(){
 
     createtable(employeeArr)
 
+    swal.fire({
+        title:"Employee Updated!!",
+        icon:"success",
+        timer:2000,
+        showConfirmButton:false
+    })
+
 }
 
 // remove
@@ -163,6 +180,14 @@ function onRemove(ele){
         createtable(employeeArr)
 
     }
+
+    swal.fire({
+        title:"Employee Deleted!",
+        icon:"success",
+        timer:3000,
+        showConfirmButton:false
+        
+    })
 
 }
 empform.addEventListener('submit',onemployeeAdd)
